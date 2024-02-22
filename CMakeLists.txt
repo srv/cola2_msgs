@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.0.2)
+cmake_minimum_required(VERSION 2.8.3)
 project(cola2_msgs)
 
 add_compile_options(-std=c++11 -Wall -Wextra)
@@ -51,3 +51,5 @@ catkin_package(
                  message_generation
                  message_runtime
 )
+
+install(FILES LICENSE.txt README.md CHANGELOG.md DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION})
