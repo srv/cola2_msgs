@@ -51,3 +51,5 @@ catkin_package(
                  message_generation
                  message_runtime
 )
+
+install(FILES LICENSE.txt README.md CHANGELOG.md DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION})
