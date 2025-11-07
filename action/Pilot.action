@@ -32,6 +32,7 @@ uint64 controller_type
 uint64 SECTION=0
 uint64 ANCHOR=1
 uint64 HOLONOMIC_KEEP_POSITION=2
+uint8 SWAY_SECTION = 3
 
 # Requester and priority
 cola2_msgs/GoalDescriptor goal

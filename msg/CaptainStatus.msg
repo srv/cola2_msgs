@@ -8,6 +8,7 @@ uint8 KEEPPOSITION = 3
 uint8 SAFETYKEEPPOSITION = 4
 uint8 EXTERNALMISSION = 5
 uint8 SECTION = 6
+uint8 SWAY_SECTION = 7
 uint8 state
 
 # Info message
